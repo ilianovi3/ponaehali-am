@@ -22,6 +22,8 @@ Paths below are relative to this skill's folder.
 
 Each page starts with a header: `title`, `url`, `section`, `site_updated` (last change on the site), `downloaded_at` (when this copy was made); surveys also have `survey_data_as_of`.
 
+The commands below assume a shell. In an app without one, do the same steps with its file search and file reading: open `references/guide/<topic>.md` first, then the pages it names.
+
 ## Answering
 
 1. **Read the guide file of the topic**, or two when the question crosses topics (a residence card needs a passport). It says where pages disagree, which rule is newer, what words the pages use, and often names the exact section.
@@ -55,7 +57,7 @@ Say plainly that ponaehali.am does not cover it, and name the closest page if on
 
 Surveys are personal experience of volunteers, not rules: give the number of reports and the date of the data, and do not present shares as odds. `guide/surveys.md` answers most questions.
 
-The published copy of this skill comes without `references/pages/surveys/`, because the site's licence does not cover the reports. If the folder is absent and the digest is not enough, say what it lacks and offer to download the reports for the user's own use with a full run of the script (see "Freshness"). Do not publish them.
+The published copy of this skill comes without `references/pages/surveys/`, because the site's licence does not cover the reports. If the folder is absent and the digest is not enough, say what it lacks and offer to download the reports for the user's own use with a full run of the script (see "Freshness"); where the script cannot run, link to the survey page on the site instead. Do not publish them.
 
 When the folder is present, use the summary file for totals of single-choice questions. In multiple-choice questions it puts combined answers ("ACBA, Ameria") and rare ones under «Другое», so count those from the reports. For combinations ("отказы в ACBA", "сроки в Гюмри") filter the reports; each one is a block separated by an empty line:
 
@@ -77,6 +79,8 @@ Check the exact wording of questions and answers in the file first; pipe to `gre
 ## Freshness
 
 `downloaded_at` is the date this information was last taken from the site. If it is more than a month old, or the question is about something that changes fast (fees, limits, bank rules), say so in the answer and offer a refresh.
+
+The refresh needs a shell and internet access. If `scripts/` is absent or cannot run here (web and mobile apps), do not promise one: give the date of the copy and the link to the latest release, https://github.com/ilianovi3/ponaehali-am/releases/latest.
 
 ```bash
 uv run scripts/crawl.py --check   # seconds: which pages changed on the site since the download
