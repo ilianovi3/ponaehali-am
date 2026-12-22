@@ -1,0 +1,12 @@
+{
+  "name": "ponaehali-am",
+  "description": "Ответы на вопросы о жизни в Армении по статьям ponaehali.am: ВНЖ, банки, ИП, налоги, документы. Со ссылками и датами. Неофициальный проект.",
+  "author": {
+    "name": "ilianovi3",
+    "url": "https://github.com/ilianovi3"
+  },
+  "homepage": "https://github.com/ilianovi3/ponaehali-am",
+  "repository": "https://github.com/ilianovi3/ponaehali-am",
+  "license": "CC-BY-NC-SA-4.0",
+  "keywords": ["armenia", "immigration", "knowledge-base"]
+}

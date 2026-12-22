@@ -1,0 +1,14 @@
+{
+  "name": "ponaehali-am",
+  "description": "Скилл с базой знаний ponaehali.am о жизни в Армении. Неофициальный проект.",
+  "owner": {
+    "name": "ilianovi3"
+  },
+  "plugins": [
+    {
+      "name": "ponaehali-am",
+      "source": "./",
+      "description": "Ответы на вопросы о жизни в Армении по статьям ponaehali.am: ВНЖ, банки, ИП, налоги, документы. Со ссылками и датами."
+    }
+  ]
+}

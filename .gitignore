@@ -1,0 +1,13 @@
+# Community reports: excluded from the site's CC licence, so never published.
+# crawl.py downloads them for personal use.
+skills/ponaehali-am/references/pages/surveys/
+
+# Local link to the skill and local Claude Code settings
+/.claude/
+
+*.skill
+__pycache__/
+.DS_Store
+.env
+local/
+.ruff_cache/
