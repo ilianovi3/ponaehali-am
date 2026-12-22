@@ -4,7 +4,7 @@ url: https://ponaehali.am/obzor-sposobov-legalnogo-dolgosrochnogo-prozhivaniya-v
 section: "Легализация: SSN, виды ВНЖ, регистрация"
 description: "Формы ВНЖ (статусы легального проживания): карты резидента с несколькими основаниями, карты РВП, регистрация для граждан РФ"
 site_updated: 2026-11-22
-downloaded_at: 2026-12-22T21:08:11+04:00
+downloaded_at: 2026-12-22T23:11:14+04:00
 ---
 
 # Обзор статусов легального проживания в Армении

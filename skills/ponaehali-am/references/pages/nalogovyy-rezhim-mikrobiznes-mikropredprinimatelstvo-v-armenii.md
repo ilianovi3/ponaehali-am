@@ -4,7 +4,7 @@ url: https://ponaehali.am/nalogovyy-rezhim-mikrobiznes-mikropredprinimatelstvo-v
 section: "Работа в качестве ИП в 🇦🇲"
 description: "Эта статья никогда не была бы написана без помощи участников нашего чата: Марины и Лусинэ."
 site_updated: 2026-11-12
-downloaded_at: 2026-12-22T21:08:10+04:00
+downloaded_at: 2026-12-22T23:11:12+04:00
 ---
 
 # Налоговый режим Микробизнес (Микропредпринимательство, Микропредприятие) в Армении

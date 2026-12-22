@@ -4,7 +4,7 @@ url: https://ponaehali.am/podacha-otchetnosti-v-statisticheskiy-komitet-armenii-
 section: "Работа в качестве ИП в 🇦🇲"
 description: "Как подать обязательную статистическую отчётность ИП и юрлица в Статистический комитет Армении через личный кабинет e-reporting.armstat.am."
 site_updated: 2026-10-20
-downloaded_at: 2026-12-22T21:08:16+04:00
+downloaded_at: 2026-12-22T23:11:23+04:00
 ---
 
 # Подача отчётности ИП в Статистический комитет Армении (Армстат)

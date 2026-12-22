@@ -4,7 +4,7 @@ url: https://ponaehali.am/otkrytie-schetov-v-interactive-brokers-uk-rezidentami-
 section: "Инвестиции и брокеры"
 description: "Выбор инвестиционных сервисов и банковских продуктов (скажем, депозитов в USD) с интересными условиями в Армении весьма ограничен, поэтому рано или поздно…"
 site_updated: 2026-10-31
-downloaded_at: 2026-12-22T21:08:15+04:00
+downloaded_at: 2026-12-22T23:11:21+04:00
 ---
 
 # Открытие счетов в Interactive Brokers резидентами Армении

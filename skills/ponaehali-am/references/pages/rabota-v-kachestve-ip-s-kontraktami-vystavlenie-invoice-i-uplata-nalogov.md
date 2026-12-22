@@ -4,7 +4,7 @@ url: https://ponaehali.am/rabota-v-kachestve-ip-s-kontraktami-vystavlenie-invoic
 section: "Работа в качестве ИП в 🇦🇲"
 description: "После открытия ИП в Армении, открытия банковских счетов ИП и (если актуально) создания аккаунта в Wise, ИП нужно понимать, как работает процесс получения…"
 site_updated: 2026-11-10
-downloaded_at: 2026-12-22T21:08:21+04:00
+downloaded_at: 2026-12-22T23:11:31+04:00
 ---
 
 # Работа в качестве ИП 🇦🇲 с контрактами: выставление invoice и уплата налогов

@@ -4,7 +4,7 @@ url: https://ponaehali.am/besplatnoe-podklyuchenie-onlayn-bankinga-ip-v-ameria
 section: "Банки: основы, требования, рекомендации, использование в РА"
 description: "В Ameria есть два способа получения доступа к онлайн банкингу для счетов ИП после одобрения заявки:"
 site_updated: 2026-11-10
-downloaded_at: 2026-12-22T21:08:04+04:00
+downloaded_at: 2026-12-22T23:10:57+04:00
 ---
 
 # Бесплатное подключение онлайн банкинга ИП в Ameria

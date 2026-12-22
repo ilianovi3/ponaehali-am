@@ -4,7 +4,7 @@ url: https://ponaehali.am/archive/arhiv-2024-nalogovaya-nagruzka-ip-v-ra-s-nalog
 section: ""
 description: "Эта статья — версия статьи про общую налоговую нагрузку наёмных работников в РА, для ИП, использующих налоговый режим “налог с оборота”, часто называемый…"
 site_updated: unknown
-downloaded_at: 2026-12-22T21:08:38+04:00
+downloaded_at: 2026-12-22T23:11:49+04:00
 in_sitemap: false
 archived: true
 ---

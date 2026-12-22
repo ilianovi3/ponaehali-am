@@ -4,7 +4,7 @@ url: https://ponaehali.am/poluchenie-mobile-id-mid-bez-grazhdanstva-armenii
 section: "Легализация: SSN, виды ВНЖ, регистрация"
 description: "Юридически возможности получения Mobile ID без гражданства РА появилась в апреле 2025, а реальное внедрение началось в июле 2025."
 site_updated: 2026-11-23
-downloaded_at: 2026-12-22T21:08:17+04:00
+downloaded_at: 2026-12-22T23:11:26+04:00
 ---
 
 # Получение Mobile ID (mID) без гражданства Армении

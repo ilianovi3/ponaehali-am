@@ -4,7 +4,7 @@ url: https://ponaehali.am/poluchenie-nomera-nalogoplatelshchika-tin-hvhh
 section: "Налогообложение"
 description: "Если у вас уже есть ИП в Армении, получать TIN (номер налогоплательщика, ИНН) не нужно, просто возьмите его из сертификата ИП (поле ՀՎՀՀ) — он не отличается у…"
 site_updated: 2026-10-31
-downloaded_at: 2026-12-22T21:08:18+04:00
+downloaded_at: 2026-12-22T23:11:26+04:00
 ---
 
 # Получение номера налогоплательщика (TIN, ՀՎՀՀ)

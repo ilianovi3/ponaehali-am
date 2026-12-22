@@ -4,7 +4,7 @@ url: https://ponaehali.am/visa-runs-v-armenii
 section: "Легализация: SSN, виды ВНЖ, регистрация"
 description: "Очень часто в чатах иммигрантов в РА можно увидеть следующий вопрос:"
 site_updated: 2026-12-18
-downloaded_at: 2026-12-22T21:08:29+04:00
+downloaded_at: 2026-12-22T23:11:45+04:00
 ---
 
 # Visa runs в Армении

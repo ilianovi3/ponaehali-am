@@ -4,7 +4,7 @@ url: https://ponaehali.am/pravila-chata-armeniya-vnzh-banki-nalogi
 section: "Разное"
 description: "Эта статья описывает правила в чате, создавшем ponaehali.am."
 site_updated: 2026-11-23
-downloaded_at: 2026-12-22T21:08:19+04:00
+downloaded_at: 2026-12-22T23:11:28+04:00
 ---
 
 # Правила чата Армения: ВНЖ, банки, налоги

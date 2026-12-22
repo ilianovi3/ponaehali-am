@@ -4,7 +4,7 @@ url: https://ponaehali.am/komissii-bankov-ra-za-ishodyashchie-swift-perevody
 section: "Международные переводы, использование вне РА"
 description: "Таблица ниже показывает диапазон комиссий у банков РА за исходящие SWIFT переводы."
 site_updated: 2026-11-10
-downloaded_at: 2026-12-22T21:08:08+04:00
+downloaded_at: 2026-12-22T23:11:07+04:00
 ---
 
 # Комиссии банков РА за исходящие SWIFT переводы

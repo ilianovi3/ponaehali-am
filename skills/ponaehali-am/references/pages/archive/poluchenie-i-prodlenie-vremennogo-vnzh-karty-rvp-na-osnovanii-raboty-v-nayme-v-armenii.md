@@ -4,7 +4,7 @@ url: https://ponaehali.am/archive/poluchenie-i-prodlenie-vremennogo-vnzh-karty-r
 section: ""
 description: "Прежде чем читать эту статью, мы очень рекомендуем ознакомиться с различными видами долгосрочного легального пребывания в РА."
 site_updated: unknown
-downloaded_at: 2026-12-22T21:08:38+04:00
+downloaded_at: 2026-12-22T23:11:49+04:00
 in_sitemap: false
 archived: true
 ---

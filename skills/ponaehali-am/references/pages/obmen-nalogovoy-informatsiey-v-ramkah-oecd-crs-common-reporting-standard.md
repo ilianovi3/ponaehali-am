@@ -4,7 +4,7 @@ url: https://ponaehali.am/obmen-nalogovoy-informatsiey-v-ramkah-oecd-crs-common-
 section: "Налогообложение"
 description: "Эта статья ставит целью коротко описать задачу, принципы и релевантные для иммигрантов в/через Армению нюансы международного соглашения об обмене налоговой…"
 site_updated: 2026-10-22
-downloaded_at: 2026-12-22T21:08:11+04:00
+downloaded_at: 2026-12-22T23:11:13+04:00
 ---
 
 # Обмен налоговой информацией в рамках OECD CRS (Common Reporting Standard)

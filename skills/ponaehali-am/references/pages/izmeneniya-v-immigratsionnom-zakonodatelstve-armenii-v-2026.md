@@ -4,7 +4,7 @@ url: https://ponaehali.am/izmeneniya-v-immigratsionnom-zakonodatelstve-armenii-v
 section: "Легализация: SSN, виды ВНЖ, регистрация"
 description: "Статья описывает значительные изменения в иммиграционном законодательстве Армении с 1 ноября 2026"
 site_updated: 2026-12-17
-downloaded_at: 2026-12-22T21:08:06+04:00
+downloaded_at: 2026-12-22T23:11:04+04:00
 ---
 
 # Изменения в иммиграционном законодательстве Армении в 2026

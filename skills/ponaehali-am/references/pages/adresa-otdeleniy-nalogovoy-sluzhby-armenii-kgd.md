@@ -4,7 +4,7 @@ url: https://ponaehali.am/adresa-otdeleniy-nalogovoy-sluzhby-armenii-kgd
 section: "Разное"
 description: "Адреса отделений налоговой можно найти на сайте Комитета Государственных Доходов."
 site_updated: 2026-11-10
-downloaded_at: 2026-12-22T21:08:04+04:00
+downloaded_at: 2026-12-22T23:10:57+04:00
 ---
 
 # Адреса отделений налоговой службы Армении (КГД)

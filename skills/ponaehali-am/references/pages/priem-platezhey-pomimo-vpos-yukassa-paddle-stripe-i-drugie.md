@@ -4,7 +4,7 @@ url: https://ponaehali.am/priem-platezhey-pomimo-vpos-yukassa-paddle-stripe-i-dr
 section: "Банки: основы, требования, рекомендации, использование в РА"
 description: "Эта статья — часть серии про варианты приёма онлайн платежей через армянские банки."
 site_updated: 2026-11-23
-downloaded_at: 2026-12-22T21:08:19+04:00
+downloaded_at: 2026-12-22T23:11:28+04:00
 ---
 
 # Приём онлайн платежей без экварийнга (VPOS): Юкасса, Paddle, Stripe, LemonSqueezy и другие

@@ -4,7 +4,7 @@ url: https://ponaehali.am/rabota-cherez-upwork-dlya-fl-i-ip-v-armenii
 section: "Работа в качестве ИП в 🇦🇲"
 description: "В этой статье описываются некоторые аспекты продажи интеллектуальных услуг на платформе Upwork. Многое из описанного применимо к другим подобным площадкам, а…"
 site_updated: 2026-11-26
-downloaded_at: 2026-12-22T21:08:20+04:00
+downloaded_at: 2026-12-22T23:11:30+04:00
 ---
 
 # Работа через Upwork для ФЛ и ИП в Армении

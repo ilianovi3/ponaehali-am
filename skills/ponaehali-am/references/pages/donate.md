@@ -4,7 +4,7 @@ url: https://ponaehali.am/donate
 section: "Разное"
 description: "Как поблагодарить авторов и сообщество ponaehali.am."
 site_updated: 2026-11-23
-downloaded_at: 2026-12-22T21:08:05+04:00
+downloaded_at: 2026-12-22T23:10:59+04:00
 ---
 
 # Как можно отблагодарить авторов ponaehali.am

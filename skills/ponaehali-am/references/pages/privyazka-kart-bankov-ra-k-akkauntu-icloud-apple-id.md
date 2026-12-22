@@ -4,7 +4,7 @@ url: https://ponaehali.am/privyazka-kart-bankov-ra-k-akkauntu-icloud-apple-id
 section: "Банки: основы, требования, рекомендации, использование в РА"
 description: "После получения карты банка в РА и пополнения её счета, многие пользователи пытаются привязать карту к своему Apple ID и терпят неудачу."
 site_updated: 2026-11-10
-downloaded_at: 2026-12-22T21:08:20+04:00
+downloaded_at: 2026-12-22T23:11:28+04:00
 ---
 
 # Привязка карт банков РА к аккаунту iCloud (Apple ID)

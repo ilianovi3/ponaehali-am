@@ -4,7 +4,7 @@ url: https://ponaehali.am/ispolzovanie-mobile-id-kak-etsp-dlya-podpisi-dokumento
 section: "Налогообложение"
 description: "Эта статья описывает использование Mobile ID (mID) в качестве средства для цифровой подписи документов, налоговых форм, и так далее."
 site_updated: 2026-11-10
-downloaded_at: 2026-12-22T21:08:05+04:00
+downloaded_at: 2026-12-22T23:11:01+04:00
 ---
 
 # Использование Mobile ID как ЭЦП для подписи документов

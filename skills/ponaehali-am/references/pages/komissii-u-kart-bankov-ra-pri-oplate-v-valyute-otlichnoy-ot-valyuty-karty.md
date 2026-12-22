@@ -4,7 +4,7 @@ url: https://ponaehali.am/komissii-u-kart-bankov-ra-pri-oplate-v-valyute-otlichn
 section: "Международные переводы, использование вне РА"
 description: "Банки РА открывают счета в ряде популярных валют, как правило, от 4 до где-то 12."
 site_updated: 2026-12-10
-downloaded_at: 2026-12-22T21:08:08+04:00
+downloaded_at: 2026-12-22T23:11:07+04:00
 ---
 
 # Комиссии у карт банков РА при оплате в валюте, отличной от валюты карты

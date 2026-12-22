@@ -4,7 +4,7 @@ url: https://ponaehali.am/kak-proishodit-pokupka-nedvizhimosti-v-armenii
 section: "Разное"
 description: "Эта статья кратко описывает, как происходит покупка недвижимости в Армении. Она была написана в 2022 на личном опыте автора."
 site_updated: 2026-11-10
-downloaded_at: 2026-12-22T21:08:06+04:00
+downloaded_at: 2026-12-22T23:11:04+04:00
 ---
 
 # Как происходит покупка недвижимости в Армении?

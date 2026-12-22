@@ -4,7 +4,7 @@ url: https://ponaehali.am/pokupka-gosudarstvennyh-obligatsiy-onlayn-cherez-treas
 section: "Инвестиции и брокеры"
 description: "Министерство финансов Армении даёт частным лицам (резидентам и нерезидентам) возможность инвестировать от 1000 AMD в государственные облигации с минимальной…"
 site_updated: 2026-10-01
-downloaded_at: 2026-12-22T21:08:17+04:00
+downloaded_at: 2026-12-22T23:11:25+04:00
 ---
 
 # Покупка государственных облигаций онлайн через Treasury Direct

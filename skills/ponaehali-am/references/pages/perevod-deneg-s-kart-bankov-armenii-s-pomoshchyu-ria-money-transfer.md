@@ -4,7 +4,7 @@ url: https://ponaehali.am/perevod-deneg-s-kart-bankov-armenii-s-pomoshchyu-ria-m
 section: "Международные переводы, использование вне РА"
 description: "Так как не у всех банков Армении открыты исходящие SWIFT переводы, альтернативные способы отправки денег, такие как Wise, PaySend, Remitly, RIA Money…"
 site_updated: 2026-10-31
-downloaded_at: 2026-12-22T21:08:15+04:00
+downloaded_at: 2026-12-22T23:11:22+04:00
 ---
 
 # Перевод денег с карт банков Армении с помощью RIA Money Transfer

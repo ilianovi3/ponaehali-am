@@ -4,7 +4,7 @@ url: https://ponaehali.am/obmen-valyut-na-rate-trading
 section: "Банки: основы, требования, рекомендации, использование в РА"
 description: "rate.am и ID Bank запустили trading.rate.am — онлайн площадку для обмена валют, доступную как физическим, так юридическим лицам-клиентам ID Bank."
 site_updated: 2026-11-10
-downloaded_at: 2026-12-22T21:08:11+04:00
+downloaded_at: 2026-12-22T23:11:14+04:00
 ---
 
 # Обмен валют на Rate.Trading

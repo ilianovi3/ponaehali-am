@@ -4,7 +4,7 @@ url: https://ponaehali.am/edinyy-tsentr-obshchestvennyh-uslug-na-vazgena-sargsya
 section: "Легализация: SSN, виды ВНЖ, регистрация"
 description: "Всё большее количество сервисов требуют визита в Единый центр общественных услуг на ул. Вазгена Саргсяна, 3 в Ереване."
 site_updated: 2026-11-23
-downloaded_at: 2026-12-22T21:08:05+04:00
+downloaded_at: 2026-12-22T23:10:59+04:00
 ---
 
 # Единый Центр Общественных Услуг на Вазгена Саргсяна, 3

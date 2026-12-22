@@ -4,7 +4,7 @@ url: https://ponaehali.am/poluchenie-elektronnyh-spravok-na-migration-e-gov-am
 section: "Легализация: SSN, виды ВНЖ, регистрация"
 description: "Эта статья — одна из нескольких статей про различные справки и выписки, которые можно получить у государственных органов в Армении:"
 site_updated: 2026-12-14
-downloaded_at: 2026-12-22T21:08:17+04:00
+downloaded_at: 2026-12-22T23:11:26+04:00
 ---
 
 # Получение электронных справок на migration.e-gov.am

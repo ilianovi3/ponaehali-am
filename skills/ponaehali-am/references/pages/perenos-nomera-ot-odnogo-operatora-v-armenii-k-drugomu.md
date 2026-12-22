@@ -4,7 +4,7 @@ url: https://ponaehali.am/perenos-nomera-ot-odnogo-operatora-v-armenii-k-drugomu
 section: "Разное"
 description: "Многие иммигранты выбирали своего оператора связи в марте 2022 и с тех пор могли прийти к выводу, что выбор оказался неоптимальным."
 site_updated: 2026-11-10
-downloaded_at: 2026-12-22T21:08:15+04:00
+downloaded_at: 2026-12-22T23:11:22+04:00
 ---
 
 # Перенос номера от одного оператора в Армении к другому

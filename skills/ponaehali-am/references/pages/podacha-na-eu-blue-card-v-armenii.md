@@ -4,7 +4,7 @@ url: https://ponaehali.am/podacha-na-eu-blue-card-v-armenii
 section: "Дальнейшая иммиграция"
 description: "Одним из самых частых вопросов про ВНЖ в Армении через трудовую деятельность можно сформулировать как"
 site_updated: 2026-11-10
-downloaded_at: 2026-12-22T21:08:16+04:00
+downloaded_at: 2026-12-22T23:11:23+04:00
 ---
 
 # Подача на EU Blue Card 🇪🇺🇩🇪 в Армении 🇦🇲

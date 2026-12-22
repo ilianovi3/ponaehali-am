@@ -4,7 +4,7 @@ url: https://ponaehali.am/nalogovaya-nagruzka-ip-v-ra-s-nalogom-s-oborota-2025
 section: "Работа в качестве ИП в 🇦🇲"
 description: "Эта статья описывает общую налоговую нагрузку ИП, использующих налоговый режим “налог с оборота”."
 site_updated: 2026-10-01
-downloaded_at: 2026-12-22T21:08:10+04:00
+downloaded_at: 2026-12-22T23:11:11+04:00
 ---
 
 # Налоговая нагрузка ИП в РА с налогом с оборота

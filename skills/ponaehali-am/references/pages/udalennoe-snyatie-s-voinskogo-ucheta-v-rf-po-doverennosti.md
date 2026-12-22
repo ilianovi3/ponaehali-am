@@ -4,7 +4,7 @@ url: https://ponaehali.am/udalennoe-snyatie-s-voinskogo-ucheta-v-rf-po-doverenno
 section: "Завершение дел в стране исхода"
 description: "За более чем три года с момента написания этой статьи, в сентябре 2026, можно сказать с уверенностью две вещи:"
 site_updated: 2026-10-31
-downloaded_at: 2026-12-22T21:08:27+04:00
+downloaded_at: 2026-12-22T23:11:43+04:00
 ---
 
 # Удалённое снятие с воинского учета в РФ по доверенности

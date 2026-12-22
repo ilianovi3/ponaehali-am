@@ -4,7 +4,7 @@ url: https://ponaehali.am/kak-uznat-svoy-nomer-nalogoplatelshchika-tin-inn-unn-i
 section: "Налогообложение"
 description: "Иногда иммигранту может потребоваться узнать и указать свой номер налогоплательщика (taxpayer identification number, TIN) в Армении. Это как правило требуется…"
 site_updated: 2026-11-10
-downloaded_at: 2026-12-22T21:08:07+04:00
+downloaded_at: 2026-12-22T23:11:06+04:00
 ---
 
 # Как узнать или получить свой номер налогоплательщика (TIN, ИНН, УНН, ՀՎՀՀ) и VAT ID в Армении

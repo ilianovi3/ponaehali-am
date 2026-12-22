@@ -4,7 +4,7 @@ url: https://ponaehali.am/sotsialnyy-nomer-v-armenii-a-k-a-sotsialnaya-karta-ssn
 section: "Легализация: SSN, виды ВНЖ, регистрация"
 description: "Один из первых шагов иммигранта в РА — получение социального номера (social security number, SSN, он же “номер госуслуг”, “номерной знак общественных услуг”,…"
 site_updated: 2026-12-16
-downloaded_at: 2026-12-22T21:08:21+04:00
+downloaded_at: 2026-12-22T23:11:34+04:00
 ---
 
 # Социальный номер в Армении (a.k.a. социальная карта, PSN, НЗОУ, SSN) и обновление связанных данных в регистре населения

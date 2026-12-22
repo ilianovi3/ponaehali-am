@@ -4,7 +4,7 @@ url: https://ponaehali.am/bankovskiy-schet-v-payoneer-dlya-ip-v-armenii
 section: "Работа в качестве ИП в 🇦🇲"
 description: "Платёжная система Payoneer позволяет не только получать платежи от клиентов со всего мира и переводить деньги подрядчикам, но и выпустить карту MasterCard…"
 site_updated: 2026-11-10
-downloaded_at: 2026-12-22T21:08:04+04:00
+downloaded_at: 2026-12-22T23:10:57+04:00
 ---
 
 # Банковский счет в Payoneer для ИП в Армении

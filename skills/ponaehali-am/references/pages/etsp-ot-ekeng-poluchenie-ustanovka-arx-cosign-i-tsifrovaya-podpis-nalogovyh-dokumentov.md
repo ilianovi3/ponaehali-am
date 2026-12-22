@@ -4,7 +4,7 @@ url: https://ponaehali.am/etsp-ot-ekeng-poluchenie-ustanovka-arx-cosign-i-tsifro
 section: "Налогообложение"
 description: "Эта статья была бы невозможна без стараний и уточнений от нескольких людей в нашем чате: Алексея, Ашота, Лусинэ, Нунэ, Никиты, Макса."
 site_updated: 2026-10-01
-downloaded_at: 2026-12-22T21:08:05+04:00
+downloaded_at: 2026-12-22T23:10:59+04:00
 ---
 
 # ЭЦП от Ekeng: получение, установка ARX CoSign и цифровая подпись налоговых документов

@@ -4,7 +4,7 @@ url: https://ponaehali.am/opyt-ispolzovaniya-kart-bankov-ra-v-kanade
 section: "Международные переводы, использование вне РА"
 description: "Эта статья описывает личный опыт использования карт банков РА в Канаде (если быть более точным, в Ontario)."
 site_updated: 2026-10-01
-downloaded_at: 2026-12-22T21:08:13+04:00
+downloaded_at: 2026-12-22T23:11:18+04:00
 ---
 
 # Опыт использования карт банков РА в Канаде

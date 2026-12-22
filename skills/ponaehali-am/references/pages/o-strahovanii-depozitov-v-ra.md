@@ -4,7 +4,7 @@ url: https://ponaehali.am/o-strahovanii-depozitov-v-ra
 section: "Банки: основы, требования, рекомендации, использование в РА"
 description: "Вклады ФЛ в банках Армении застрахованы с помощью средств фонда страхования вкладов (Deposit guarantee fund of Armenia), в который делают отчисления…"
 site_updated: 2026-11-10
-downloaded_at: 2026-12-22T21:08:11+04:00
+downloaded_at: 2026-12-22T23:11:13+04:00
 ---
 
 # О страховании депозитов в РА

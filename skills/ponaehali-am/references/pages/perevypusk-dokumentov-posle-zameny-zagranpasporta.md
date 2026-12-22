@@ -4,7 +4,7 @@ url: https://ponaehali.am/perevypusk-dokumentov-posle-zameny-zagranpasporta
 section: "Легализация: SSN, виды ВНЖ, регистрация"
 description: "Эта короткая статья описывает процесс обновления документов после замены загранпаспорта."
 site_updated: 2026-12-04
-downloaded_at: 2026-12-22T21:08:16+04:00
+downloaded_at: 2026-12-22T23:11:23+04:00
 ---
 
 # Перевыпуск документов после замены загранпаспорта

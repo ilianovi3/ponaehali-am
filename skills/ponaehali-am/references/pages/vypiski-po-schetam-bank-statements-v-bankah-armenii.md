@@ -4,7 +4,7 @@ url: https://ponaehali.am/vypiski-po-schetam-bank-statements-v-bankah-armenii
 section: "Банки: основы, требования, рекомендации, использование в РА"
 description: "Один или два раза в месяц банки в РА присылают своим клиентам выписки по счетам."
 site_updated: 2026-12-22
-downloaded_at: 2026-12-22T21:08:31+04:00
+downloaded_at: 2026-12-22T23:11:46+04:00
 ---
 
 # Выписки по счетам (bank statements) в банках Армении

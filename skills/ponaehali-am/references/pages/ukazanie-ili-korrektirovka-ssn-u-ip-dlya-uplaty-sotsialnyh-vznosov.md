@@ -4,7 +4,7 @@ url: https://ponaehali.am/ukazanie-ili-korrektirovka-ssn-u-ip-dlya-uplaty-sotsia
 section: "Работа в качестве ИП в 🇦🇲"
 description: "ИП в Армении уплачивают социальные взносы за предыдущий год один раз в году"
 site_updated: 2026-12-16
-downloaded_at: 2026-12-22T21:08:27+04:00
+downloaded_at: 2026-12-22T23:11:43+04:00
 ---
 
 # Указание или корректировка SSN в реестре юридических лиц РА

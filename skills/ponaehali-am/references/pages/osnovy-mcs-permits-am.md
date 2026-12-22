@@ -4,7 +4,7 @@ url: https://ponaehali.am/osnovy-mcs-permits-am
 section: "Легализация: SSN, виды ВНЖ, регистрация"
 description: "Структура сайта mcs-permits.am и прямые ссылки на его основные разделы"
 site_updated: 2026-12-14
-downloaded_at: 2026-12-22T21:08:14+04:00
+downloaded_at: 2026-12-22T23:11:19+04:00
 ---
 
 # Основы mcs-permits.am

@@ -4,7 +4,7 @@ url: https://ponaehali.am/vpos-onlayn-ekvayring-tehnicheskaya-integratsiya
 section: "Банки: основы, требования, рекомендации, использование в РА"
 description: "Эта статья — часть серии про варианты приёма онлайн платежей в контексте иммиграции в Армению."
 site_updated: 2026-11-23
-downloaded_at: 2026-12-22T21:08:30+04:00
+downloaded_at: 2026-12-22T23:11:45+04:00
 ---
 
 # VPOS (онлайн эквайринг) в Армении: техническая интеграция

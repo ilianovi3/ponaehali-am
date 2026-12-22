@@ -4,7 +4,7 @@ url: https://ponaehali.am/nahozhdenie-v-armenii-dolshe-razreshennogo-sroka-overs
 section: "Легализация: SSN, виды ВНЖ, регистрация"
 description: "Эта очень короткая статья объясняет основы законодательства Армении в ситуации, когда человек в статусе туриста (или с истёкшей формой ВНЖ) остаётся в…"
 site_updated: 2026-11-23
-downloaded_at: 2026-12-22T21:08:09+04:00
+downloaded_at: 2026-12-22T23:11:09+04:00
 ---
 
 # Нахождение в Армении дольше разрешенного срока (overstay)

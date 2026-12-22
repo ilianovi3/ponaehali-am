@@ -4,7 +4,7 @@ url: https://ponaehali.am/zakazy-iz-onlayn-magazinov-cherez-forvarderov-onex-glo
 section: "Архив"
 description: "Так как Армения — маленькая экономика, здесь не самый широкий выбор товаров в местных магазинах. Многие онлайн магазины сами в Армению не доставляют. Поэтому…"
 site_updated: 2026-11-10
-downloaded_at: 2026-12-22T21:08:31+04:00
+downloaded_at: 2026-12-22T23:11:47+04:00
 ---
 
 # Заказы из онлайн магазинов через форвардеров: Onex, Globbing

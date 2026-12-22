@@ -4,7 +4,7 @@ url: https://ponaehali.am/drugie-chaty-i-resursy-dlya-immigrantov-v-armenii
 section: "Подготовка к переезду, экстренная эмиграция"
 description: "(Почти) любые темы: чат иммигрантов Армения Взаимопомощь haywiki.org"
 site_updated: 2026-11-23
-downloaded_at: 2026-12-22T21:08:05+04:00
+downloaded_at: 2026-12-22T23:10:59+04:00
 ---
 
 # Другие чаты и ресурсы для иммигрантов в Армении

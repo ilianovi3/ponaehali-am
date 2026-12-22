@@ -4,7 +4,7 @@ url: https://ponaehali.am/ot-prileta-do-vnzh-cherez-trudoustroystvo-v-armenii-pl
 section: "Подготовка к переезду, экстренная эмиграция"
 description: "от первых шагов в стране до карты РВП"
 site_updated: 2026-11-30
-downloaded_at: 2026-12-22T21:08:14+04:00
+downloaded_at: 2026-12-22T23:11:21+04:00
 ---
 
 # От прилета до ВНЖ через трудоустройство в Армении: план действий

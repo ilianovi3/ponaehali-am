@@ -4,7 +4,7 @@ url: https://ponaehali.am/surveys
 section: ""
 description: "Отчёты участников сообщества ponaehali.am о личном опыте: ВНЖ, банки, налоги и смежные темы"
 site_updated: 2026-12-21
-downloaded_at: 2026-12-22T21:08:04+04:00
+downloaded_at: 2026-12-22T23:10:57+04:00
 survey_data_as_of: 2026-12-21
 ---
 

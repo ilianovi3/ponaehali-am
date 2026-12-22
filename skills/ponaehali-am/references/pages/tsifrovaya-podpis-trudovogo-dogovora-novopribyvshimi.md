@@ -4,7 +4,7 @@ url: https://ponaehali.am/tsifrovaya-podpis-trudovogo-dogovora-novopribyvshimi
 section: "Легализация: SSN, виды ВНЖ, регистрация"
 description: "Эта статья — дополнение к статье про карты РВП и статье про Mobile ID, описывающая новый (2026-2027) процесс найма сотрудников, ключевыми требованиями…"
 site_updated: 2026-11-18
-downloaded_at: 2026-12-22T21:08:37+04:00
+downloaded_at: 2026-12-22T23:11:41+04:00
 ---
 
 # Цифровая подпись трудового договора новоприбывшими

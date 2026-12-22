@@ -4,7 +4,7 @@ url: https://ponaehali.am/archive/poluchenie-vnzh-v-ra-na-osnovanii-semeynyh-svy
 section: ""
 description: "Как и в подавляющем большинстве стран, в Армении есть различные пути долговременного легального пребывания."
 site_updated: unknown
-downloaded_at: 2026-12-22T21:08:38+04:00
+downloaded_at: 2026-12-22T23:11:49+04:00
 in_sitemap: false
 archived: true
 ---

@@ -4,7 +4,7 @@ url: https://ponaehali.am/kak-vstat-na-uchet-v-konsulstve-rf-v-erevane
 section: "Завершение дел в стране исхода"
 description: "Эта статья коротко описывает процесс постановки на консульский учёт в консульстве РФ в Армении."
 site_updated: 2026-09-28
-downloaded_at: 2026-12-22T21:08:07+04:00
+downloaded_at: 2026-12-22T23:11:05+04:00
 ---
 
 # Как встать на учёт в консульстве РФ в Ереване

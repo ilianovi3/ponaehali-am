@@ -4,7 +4,7 @@ url: https://ponaehali.am/tsifrovye-virtualnye-karty-v-bankah-armenii
 section: "Банки: основы, требования, рекомендации, использование в РА"
 description: "Большинство банков в Армении предлагают карты Visa Digital, Visa Virtual, MasterCard Digital First: Ameria, ACBA, Converse Bank, Ardshinbank, ID, Ineco. Как…"
 site_updated: 2026-11-16
-downloaded_at: 2026-12-22T21:08:27+04:00
+downloaded_at: 2026-12-22T23:11:42+04:00
 ---
 
 # Цифровые (виртуальные) карты в банках Армении

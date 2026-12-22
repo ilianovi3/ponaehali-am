@@ -4,7 +4,7 @@ url: https://ponaehali.am/proof-of-residency-i-proof-of-address-chto-eto-i-kakie
 section: "Банки: основы, требования, рекомендации, использование в РА"
 description: "Многие международные сервисы, от брокеров до Google AdSense/YouTube, потребуют подтвердить резидентство и/или адрес в заявленной стране проживания."
 site_updated: 2026-11-23
-downloaded_at: 2026-12-22T21:08:20+04:00
+downloaded_at: 2026-12-22T23:11:29+04:00
 ---
 
 # Proof of Residency и Proof of Address: что это и какие документы подойдут?
